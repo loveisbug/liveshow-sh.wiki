@@ -26,7 +26,7 @@
 
 ### 战马
 
-### 霓雾
+### [霓雾](https://github.com/loveisbug/liveshow-sh/wiki/%E9%9C%93%E9%9B%BE)
 
 ### 与她
 
