@@ -16,7 +16,7 @@
 
 #### 在水星
 
-### 以太
+### [以太](https://github.com/loveisbug/liveshow-sh/wiki/%E4%BB%A5%E5%A4%AA)
 
 ### 野生
 
