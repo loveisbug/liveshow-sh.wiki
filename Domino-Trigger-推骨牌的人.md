@@ -18,7 +18,7 @@ Alternative Rock / Post-Grunge / Psychedelic-Rock
 
 ## 演出经历
 
-2019-04-30 | 育音堂 | The Underground Calling Vol.2（with ）  
+2019-04-30 | 育音堂 | The Underground Calling Vol.2（with FYB，短裤里的诗歌）  
 2019-04-18 | 上海MAO | 春·声 Spring Voice Vol.7（with Clay Doll，A Band）  
 2019-03-29 | 育音堂 | The Underground Calling Vol.1（with the Flood，高清五马）  
 2019-03-09 | 育音堂 | We Are Shanghai Vol.6（with Ten Toes，The Founders，Pill Couple，The Kalapas，Blood of Life，Skinny O.G. & Queen Diamond）
