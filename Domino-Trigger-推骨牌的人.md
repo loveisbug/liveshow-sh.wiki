@@ -1,0 +1,24 @@
+## 简介
+### 成员
+吉他：KZ  
+贝斯&人声：大寒  
+鼓：Jim
+
+### 风格
+Alternative Rock / Post-Grunge / Psychedelic-Rock  
+触发它，  
+等待一个未知的后果。  
+像个无畏的孩子。  
+
+搭建一个乐园，再亲手启动一个开关毁灭它。  
+用温柔的指尖，戳破墙壁。  
+坍塌！坍塌！  
+踩在环形的废墟上，  
+像个叛逆的大人。  
+
+## 演出经历
+
+2019-04-30 | 育音堂 | The Underground Calling Vol.2（with ）  
+2019-04-18 | 上海MAO | 春·声 Spring Voice Vol.7（with Clay Doll，A Band）  
+2019-03-29 | 育音堂 | The Underground Calling Vol.1（with the Flood，高清五马）  
+2019-03-09 | 育音堂 | We Are Shanghai Vol.6（with Ten Toes，The Founders，Pill Couple，The Kalapas，Blood of Life，Skinny O.G. & Queen Diamond）
