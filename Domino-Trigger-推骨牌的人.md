@@ -6,6 +6,7 @@
 
 ### 风格
 Alternative Rock / Post-Grunge / Psychedelic-Rock  
+
 触发它，  
 等待一个未知的后果。  
 像个无畏的孩子。  
