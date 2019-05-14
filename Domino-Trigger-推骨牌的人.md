@@ -19,7 +19,7 @@ Alternative Rock / Post-Grunge / Psychedelic-Rock
 
 ## 演出经历
 
-2019-05-26 | 育音堂 | 劣质梦Vol.3（with 飞行游戏，Nerve Passenger）
+2019-05-26 | 育音堂 | 劣质梦Vol.3（with 飞行游戏，Nerve Passenger）  
 2019-04-30 | 育音堂 | The Underground Calling Vol.2（with FYB，短裤里的诗歌）  
 2019-04-18 | 上海MAO | 春·声 Spring Voice Vol.7（with Clay Doll，A Band）  
 2019-03-29 | 育音堂 | The Underground Calling Vol.1（with the Flood，高清五马）  
