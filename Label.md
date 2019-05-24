@@ -20,9 +20,11 @@
 
 ### 野生
 
-### 生煎
+### [生煎](https://github.com/loveisbug/liveshow-sh/wiki/%E7%94%9F%E7%85%8E)
 
 ### 大福
+
+### [美丽唱片](https://github.com/loveisbug/liveshow-sh/wiki/%E7%BE%8E%E4%B8%BD%E5%94%B1%E7%89%87)
 
 ### 战马
 
