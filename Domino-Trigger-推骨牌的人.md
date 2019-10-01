@@ -22,6 +22,8 @@ Alternative Rock / Post-Grunge / Psychedelic-Rock
 
 ## 演出经历
 
+2019-10-02 | 万代南梦宫 | 河畔音乐季（with 无栖，拾羽，和平饭店，丢莱卡）  
+2019-09-28 | 育音堂 | 幻の夜（with 水门汀，地藏）  
 2019-09-13 | 杭州 HILivehouse | “三个蓝月”（with 固体李逵，明天的盐）  
 2019-06-30 | LOFAS | 迷幻垃圾桶（with 汨mii，玫瑰博士）  
 2019-05-26 | 育音堂 | 劣质梦Vol.3（with 飞行游戏，Nerve Passenger）  
