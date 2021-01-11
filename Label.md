@@ -32,6 +32,10 @@
 
 ### [霓雾](https://github.com/loveisbug/liveshow-sh/wiki/%E9%9C%93%E9%9B%BE)
 
+### 明堂唱片
+
+### 草台回声
+
 ### 与她
 
 ### 琪琪
