@@ -12,7 +12,7 @@
 
 ### 太合音乐
 
-* #### 兵马司
+* #### [兵马司](https://github.com/loveisbug/liveshow-sh/wiki/%E5%85%B5%E9%A9%AC%E5%8F%B8%E5%94%B1%E7%89%87)
 
 * #### 赤瞳
 
@@ -20,7 +20,7 @@
 
 ### [以太](https://github.com/loveisbug/liveshow-sh/wiki/%E4%BB%A5%E5%A4%AA)
 
-### 野生
+### [野生](https://github.com/loveisbug/liveshow-sh/wiki/%E9%87%8E%E7%94%9F%E5%94%B1%E7%89%87)
 
 ### [生煎](https://github.com/loveisbug/liveshow-sh/wiki/%E7%94%9F%E7%85%8E)
 
@@ -36,7 +36,7 @@
 
 ### 琪琪
 
-### 口鸟
+### [口鸟ColdNeo](https://github.com/loveisbug/liveshow-sh/wiki/%E5%8F%A3%E9%B8%9FColdNeo)
 
 ### 肥脸
 
