@@ -4,7 +4,7 @@
 
 * #### 北河叁
 
-* #### watermade水形
+* #### [watermade水形](https://github.com/loveisbug/liveshow-sh/wiki/watermade%E6%B0%B4%E5%BD%A2)
 
 * #### MDSK
 
